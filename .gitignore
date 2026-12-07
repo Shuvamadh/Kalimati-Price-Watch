@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Rebuilt by `python -m kalimati load`
+data/processed/*.db
+
+# Course admin sheets (contain classmates' names and roll numbers)
+*.xlsx
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,2 @@
+# Installs the project itself (src/kalimati) plus Jupyter and pytest.
+-e .[dev]
