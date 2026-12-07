@@ -59,6 +59,7 @@ src/kalimati/
     database.py     stage 3: tidy table -> SQLite, plus read helpers
     analysis.py     volatility and festival measures
     plots.py        chart functions
+    style.py        house chart style: fonts, colours, legend panel
     __main__.py     the command line
 data/raw/           one untouched page per day and language (do not edit by hand)
 data/processed/     prices_clean.csv (in Git) and kalimati.db (rebuilt locally)
@@ -90,6 +91,7 @@ Current contents: 9,950 price rows, 128 commodities, 90 of 91 days (29 October 2
 - Work on your own branch (`git checkout -b cleaning`) and open a pull request into `main`.
 - Reusable code goes in `src/kalimati/`; notebooks import it instead of copying it.
 - Never edit files in `data/raw/` by hand. They change only by re-running the scraper.
+- Charts use the shared style in `src/kalimati/style.py`; take colours from there, not hex codes in notebooks.
 - Run `pytest` before you push.
 
 ## Things still to decide
